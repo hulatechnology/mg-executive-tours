@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { MailIcon, WhatsAppIcon } from "@/components/Icons";
 import { tours } from "@/data/tours";
-import { ENQUIRY_OPENING, enquiryMessage, guestsText, mailLink, priceText, waLink } from "@/lib/whatsapp";
+import { ENQUIRY_OPENING, enquiryMessage, guestsText, mailLink, waLink } from "@/lib/whatsapp";
+import { formatRand, formatUsd } from "@/lib/price";
 
 const OTHER = ["Not sure yet, please advise", "Custom tour"];
 
@@ -53,7 +54,7 @@ export default function EnquiryForm() {
             ))}
             {tours.map((t) => (
               <option key={t.slug} value={t.slug}>
-                {t.name} ({t.duration}, {priceText(t)})
+                {t.name}: {t.specialZAR ? "special" : "from"} {formatRand(t.specialZAR ?? t.fromZAR)} / {formatUsd(t.specialZAR ?? t.fromZAR)}
               </option>
             ))}
           </select>

@@ -1,5 +1,5 @@
 import { EMAIL } from "@/lib/site";
-import { formatRand } from "@/lib/price";
+import { formatRand, formatUsd } from "@/lib/price";
 import type { Tour } from "@/data/types";
 
 // WhatsApp number in international format, no + or spaces.
@@ -16,8 +16,8 @@ export function mailLink(subject: string, body: string): string {
 // The price as the guest saw it on the site, so Frank knows what they're expecting.
 export function priceText(t: Tour): string {
   return t.specialZAR
-    ? `Special ${formatRand(t.specialZAR)} (usually ${formatRand(t.fromZAR)})`
-    : `From ${formatRand(t.fromZAR)}`;
+    ? `Special ${formatRand(t.specialZAR)} / about ${formatUsd(t.specialZAR)} (usually ${formatRand(t.fromZAR)})`
+    : `From ${formatRand(t.fromZAR)} / about ${formatUsd(t.fromZAR)}`;
 }
 
 export function tourQuestion(t: Tour): string {

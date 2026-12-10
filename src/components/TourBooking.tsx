@@ -115,7 +115,7 @@ export default function TourBooking({ tour }: { tour: Tour }) {
         <MailIcon className="h-4 w-4" />
         Book by email instead
       </button>
-      <p className="mt-3 text-center text-xs text-ink/50">Nothing is final until we confirm in writing.</p>
+      <p className="mt-3 text-center text-xs text-ink/50">US dollar prices are a guide. Nothing is final until we confirm in writing.</p>
 
       <a
         href={waLink(tourQuestion(tour))}
