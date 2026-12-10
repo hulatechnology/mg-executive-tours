@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  /* Navy, gold and cream from the client's current site */
+  --navy: #0e2240;
+  --navy-2: #173158;
+  --gold: #c9a24a; /* lines, stars, small accents */
+  --gold-btn: #dcb555; /* buttons, with navy text */
+  --gold-btn-hover: #cfa63f;
+  --gold-text: #8a6a1f; /* gold that is readable as text on white */
+  --cream: #f7f2ea;
+  --ink: #1d2533;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-2: var(--navy-2);
+  --color-gold: var(--gold);
+  --color-gold-btn: var(--gold-btn);
+  --color-gold-btn-hover: var(--gold-btn-hover);
+  --color-gold-text: var(--gold-text);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-playfair);
+}
+
+body {
+  background: #fff;
+  color: var(--ink);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-playfair), Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Small gold rule above section titles */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+.eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 1px;
+  background: var(--gold);
+}
+.on-dark .eyebrow,
+.eyebrow.on-dark {
+  color: var(--gold-btn);
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
