@@ -144,7 +144,8 @@ export const tours: Tour[] = [
     ],
     duration: "2 days",
     categories: ["Overnight", "Wildlife"],
-    fromZAR: 11900,
+    fromZAR: 11850,
+    priceUnit: "per person sharing",
     featured: true,
     itinerary: [
       { title: "Day 1: Cape Town to Garden Route Game Lodge", meals: "Dinner", stay: "Overnight at Garden Route Game Lodge" },

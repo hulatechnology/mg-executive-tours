@@ -14,6 +14,7 @@ export default function Price({ tour, size = "md" }: { tour: Tour; size?: "md" |
       )}
       <span className={`${big} font-semibold text-navy`}>{formatRand(zar)}</span>
       {tour.specialZAR && <span className="ml-2 text-sm text-ink/45 line-through">{formatRand(tour.fromZAR)}</span>}
+      {tour.priceUnit && <span className="mt-0.5 block text-xs font-medium text-ink/70">{tour.priceUnit}</span>}
       <span className="mt-0.5 block text-xs font-medium text-ink/55">≈ {formatUsd(zar)}</span>
     </div>
   );

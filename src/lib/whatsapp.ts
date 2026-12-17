@@ -15,9 +15,10 @@ export function mailLink(subject: string, body: string): string {
 
 // The price as the guest saw it on the site, so Frank knows what they're expecting.
 export function priceText(t: Tour): string {
+  const unit = t.priceUnit ? ` ${t.priceUnit}` : "";
   return t.specialZAR
-    ? `Special ${formatRand(t.specialZAR)} / about ${formatUsd(t.specialZAR)} (usually ${formatRand(t.fromZAR)})`
-    : `From ${formatRand(t.fromZAR)} / about ${formatUsd(t.fromZAR)}`;
+    ? `Special ${formatRand(t.specialZAR)} / about ${formatUsd(t.specialZAR)} (usually ${formatRand(t.fromZAR)})${unit}`
+    : `From ${formatRand(t.fromZAR)} / about ${formatUsd(t.fromZAR)}${unit}`;
 }
 
 export function tourQuestion(t: Tour): string {

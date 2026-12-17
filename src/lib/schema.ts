@@ -17,7 +17,7 @@ export function businessSchema() {
     telephone: PHONE_TEL,
     email: EMAIL,
     founder: { "@type": "Person", name: OWNER },
-    priceRange: "R3,250 - R11,900",
+    priceRange: "R3,250 - R11,850",
     address: { "@type": "PostalAddress", addressLocality: "Cape Town", addressRegion: "Western Cape", addressCountry: "ZA" },
     areaServed: [
       { "@type": "City", name: "Cape Town" },

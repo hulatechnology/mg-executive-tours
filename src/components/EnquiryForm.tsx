@@ -54,7 +54,7 @@ export default function EnquiryForm() {
             ))}
             {tours.map((t) => (
               <option key={t.slug} value={t.slug}>
-                {t.name}: {t.specialZAR ? "special" : "from"} {formatRand(t.specialZAR ?? t.fromZAR)} / {formatUsd(t.specialZAR ?? t.fromZAR)}
+                {t.name}: {t.specialZAR ? "special" : "from"} {formatRand(t.specialZAR ?? t.fromZAR)} / {formatUsd(t.specialZAR ?? t.fromZAR)}{t.priceUnit ? ` ${t.priceUnit}` : ""}
               </option>
             ))}
           </select>
