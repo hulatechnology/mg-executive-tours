@@ -210,6 +210,10 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-10 text-center text-sm text-ink/60">
+            <a href={SOCIAL.google} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy underline underline-offset-4 hover:text-gold-text">
+              Find us on Google
+            </a>
+            <span className="mx-2">·</span>
             More reviews on{" "}
             <a href={SOCIAL.airbnb} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy underline underline-offset-4 hover:text-gold-text">
               Frank&apos;s Airbnb profile

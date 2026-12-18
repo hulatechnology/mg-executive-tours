@@ -11,6 +11,7 @@ export const SOCIAL = {
   instagram: "https://instagram.com/mgexecutivetravel",
   facebook: "https://www.facebook.com/mgexecutivetravel",
   airbnb: "https://www.airbnb.co.za/users/profile/1528360856751107855",
+  google: "https://share.google/R2NfKVM6HrM1N6eFz", // Google Business Profile
 };
 
 export const NAV = [

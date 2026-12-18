@@ -3,7 +3,7 @@ import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
-import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon } from "@/components/Icons";
+import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon, PinIcon } from "@/components/Icons";
 import { breadcrumbSchema } from "@/lib/schema";
 import { EMAIL, OWNER, PHONE, PHONE_TEL, SOCIAL } from "@/lib/site";
 
@@ -44,6 +44,9 @@ export default function ContactPage() {
             <Link href="/custom-tours" className="font-semibold text-navy underline underline-offset-4">custom trip</Link>.
           </p>
           <div className="flex flex-wrap gap-3">
+            <a href={SOCIAL.google} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-navy ring-1 ring-black/10 hover:ring-navy/40">
+              <PinIcon className="h-4 w-4" /> Find us on Google
+            </a>
             <a href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-navy ring-1 ring-black/10 hover:ring-navy/40">
               <InstagramIcon className="h-4 w-4" /> Instagram
             </a>

@@ -26,7 +26,7 @@ export function businessSchema() {
       { "@type": "City", name: "Cape Town" },
       { "@type": "AdministrativeArea", name: "Western Cape" },
     ],
-    sameAs: [SOCIAL.facebook, SOCIAL.instagram, SOCIAL.airbnb],
+    sameAs: [SOCIAL.google, SOCIAL.facebook, SOCIAL.instagram, SOCIAL.airbnb],
     review: reviews.map((r) => ({
       "@type": "Review",
       author: { "@type": "Person", name: r.name },

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
-import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
+import { FacebookIcon, HomeIcon, InstagramIcon, PinIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 import { tours } from "@/data/tours";
 import { EMAIL, NAV, PHONE, PHONE_TEL, SOCIAL, TAGLINE } from "@/lib/site";
 
@@ -14,6 +14,9 @@ export default function Footer() {
             Private, small-group tours of Cape Town and the Western Cape. {TAGLINE}.
           </p>
           <div className="mt-5 flex gap-3">
+            <a href={SOCIAL.google} target="_blank" rel="noopener noreferrer" aria-label="MG Executive Travel & Tours on Google" className="rounded-full border border-navy/15 p-2 text-navy transition hover:border-gold hover:text-gold-text">
+              <PinIcon className="h-4 w-4" />
+            </a>
             <a href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="rounded-full border border-navy/15 p-2 text-navy transition hover:border-gold hover:text-gold-text">
               <InstagramIcon className="h-4 w-4" />
             </a>
