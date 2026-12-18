@@ -12,7 +12,7 @@ export function businessSchema() {
     "@id": BUSINESS_ID,
     name: SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/images/site/logo-icon.webp`,
+    logo: `${SITE_URL}/images/site/logo-full.webp`,
     image: `${SITE_URL}/images/site/table-mountain-sunset-bloubergstrand.webp`,
     telephone: PHONE_TEL,
     email: EMAIL,
