@@ -5,7 +5,7 @@ import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
 import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon, PinIcon } from "@/components/Icons";
 import { breadcrumbSchema } from "@/lib/schema";
-import { EMAIL, OWNER, PHONE, PHONE_TEL, SOCIAL } from "@/lib/site";
+import { EMAIL, OWNER, PHONE, PHONE_TEL, SOCIAL, ADDRESS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us & Book a Tour",
@@ -39,8 +39,17 @@ export default function ContactPage() {
               <span className="break-all text-sm text-ink/65">{EMAIL}</span>
             </span>
           </a>
+          <a href={SOCIAL.google} target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 rounded-2xl bg-cream p-6 text-navy transition hover:bg-cream/70">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white text-gold-text"><PinIcon /></span>
+            <span>
+              <span className="block text-xl font-semibold">Find us</span>
+              <span className="text-sm text-ink/65">
+                {ADDRESS.street}, {ADDRESS.suburb}, {ADDRESS.city}, {ADDRESS.postcode}
+              </span>
+            </span>
+          </a>
           <p className="pt-4 text-ink/70">
-            Based in Cape Town, with pickups across the city. Browse our <Link href="/tours" className="font-semibold text-navy underline underline-offset-4">tours</Link> or plan a{" "}
+            We pick you up from your accommodation anywhere in and around Cape Town. Browse our <Link href="/tours" className="font-semibold text-navy underline underline-offset-4">tours</Link> or plan a{" "}
             <Link href="/custom-tours" className="font-semibold text-navy underline underline-offset-4">custom trip</Link>.
           </p>
           <div className="flex flex-wrap gap-3">

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "@/components/Logo";
 import { FacebookIcon, HomeIcon, InstagramIcon, PinIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 import { tours } from "@/data/tours";
-import { EMAIL, NAV, PHONE, PHONE_TEL, SOCIAL, TAGLINE } from "@/lib/site";
+import { ADDRESS, EMAIL, NAV, PHONE, PHONE_TEL, SOCIAL, TAGLINE } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -77,7 +77,16 @@ export default function Footer() {
                 <MailIcon className="h-4 w-4 shrink-0 text-gold-text" /> {EMAIL}
               </a>
             </li>
-            <li className="pt-1 text-ink/55">Based in Cape Town, South Africa</li>
+            <li>
+              <a href={SOCIAL.google} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2.5 transition hover:text-navy">
+                <PinIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold-text" />
+                <span>
+                  {ADDRESS.street}, {ADDRESS.suburb}
+                  <br />
+                  {ADDRESS.city}, {ADDRESS.postcode}
+                </span>
+              </a>
+            </li>
           </ul>
         </div>
       </div>

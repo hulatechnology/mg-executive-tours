@@ -2,7 +2,7 @@ import type { Tour } from "@/data/types";
 import type { Faq } from "@/data/faqs";
 import { currentPrice } from "@/data/tours";
 import { reviews } from "@/data/reviews";
-import { EMAIL, PHONE_TEL, SITE_NAME, SITE_URL, SOCIAL, OWNER, TAGLINE } from "@/lib/site";
+import { ADDRESS, EMAIL, PHONE_TEL, SITE_NAME, SITE_URL, SOCIAL, OWNER, TAGLINE } from "@/lib/site";
 
 const BUSINESS_ID = `${SITE_URL}/#business`;
 
@@ -21,7 +21,14 @@ export function businessSchema() {
     foundingDate: "2024",
     founder: { "@type": "Person", name: OWNER, jobTitle: "Founder and tour guide" },
     priceRange: "R3,250 - R11,850",
-    address: { "@type": "PostalAddress", addressLocality: "Cape Town", addressRegion: "Western Cape", addressCountry: "ZA" },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: `${ADDRESS.street}, ${ADDRESS.suburb}`,
+      addressLocality: ADDRESS.city,
+      addressRegion: "Western Cape",
+      postalCode: ADDRESS.postcode,
+      addressCountry: "ZA",
+    },
     areaServed: [
       { "@type": "City", name: "Cape Town" },
       { "@type": "AdministrativeArea", name: "Western Cape" },
