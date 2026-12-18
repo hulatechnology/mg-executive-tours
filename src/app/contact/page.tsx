@@ -3,7 +3,7 @@ import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import EnquiryForm from "@/components/EnquiryForm";
 import JsonLd from "@/components/JsonLd";
-import { FacebookIcon, InstagramIcon, MailIcon, PhoneIcon } from "@/components/Icons";
+import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon } from "@/components/Icons";
 import { breadcrumbSchema } from "@/lib/schema";
 import { EMAIL, OWNER, PHONE, PHONE_TEL, SOCIAL } from "@/lib/site";
 
@@ -43,12 +43,15 @@ export default function ContactPage() {
             Based in Cape Town, with pickups across the city. Browse our <Link href="/tours" className="font-semibold text-navy underline underline-offset-4">tours</Link> or plan a{" "}
             <Link href="/custom-tours" className="font-semibold text-navy underline underline-offset-4">custom trip</Link>.
           </p>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
             <a href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-navy ring-1 ring-black/10 hover:ring-navy/40">
               <InstagramIcon className="h-4 w-4" /> Instagram
             </a>
             <a href={SOCIAL.facebook} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-navy ring-1 ring-black/10 hover:ring-navy/40">
               <FacebookIcon className="h-4 w-4" /> Facebook
+            </a>
+            <a href={SOCIAL.airbnb} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-navy ring-1 ring-black/10 hover:ring-navy/40">
+              <HomeIcon className="h-4 w-4" /> Airbnb reviews
             </a>
           </div>
         </div>

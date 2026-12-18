@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
-import { FacebookIcon, InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
+import { FacebookIcon, HomeIcon, InstagramIcon, MailIcon, PhoneIcon, WhatsAppIcon } from "@/components/Icons";
 import { tours } from "@/data/tours";
 import { EMAIL, NAV, PHONE, PHONE_TEL, SOCIAL, TAGLINE } from "@/lib/site";
 
@@ -19,6 +19,9 @@ export default function Footer() {
             </a>
             <a href={SOCIAL.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="rounded-full border border-white/15 p-2 transition hover:border-gold hover:text-gold-btn">
               <FacebookIcon className="h-4 w-4" />
+            </a>
+            <a href={SOCIAL.airbnb} target="_blank" rel="noopener noreferrer" aria-label="Frank's Airbnb profile and reviews" className="rounded-full border border-white/15 p-2 transition hover:border-gold hover:text-gold-btn">
+              <HomeIcon className="h-4 w-4" />
             </a>
           </div>
         </div>

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { MailIcon, WhatsAppIcon } from "@/components/Icons";
+import PrivacyNote from "@/components/PrivacyNote";
 import { mailLink, waLink } from "@/lib/whatsapp";
 
 const INTERESTS = [
@@ -121,6 +122,7 @@ export default function CustomTourForm() {
           <MailIcon className="h-4 w-4" /> Send by email
         </button>
       </div>
+      <PrivacyNote className="mt-3" />
     </div>
   );
 }

@@ -60,3 +60,6 @@ export const InstagramIcon = ({ className }: P) => (
 export const FacebookIcon = ({ className = "h-5 w-5" }: P) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4a20 20 0 0 0-2.2-.1c-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3Z" /></svg>
 );
+export const HomeIcon = ({ className }: P) => (
+  <svg {...base(className)}><path d="M3 10.5 12 3l9 7.5" /><path d="M5 9v11h14V9" /><path d="M10 20v-6h4v6" /></svg>
+);

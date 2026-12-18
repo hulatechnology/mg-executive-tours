@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Price from "@/components/Price";
 import { MailIcon, WhatsAppIcon } from "@/components/Icons";
+import PrivacyNote from "@/components/PrivacyNote";
 import { BOOKING_OPENING, enquiryMessage, mailLink, tourQuestion, waLink } from "@/lib/whatsapp";
 import type { Tour } from "@/data/types";
 
@@ -116,6 +117,7 @@ export default function TourBooking({ tour }: { tour: Tour }) {
         Book by email instead
       </button>
       <p className="mt-3 text-center text-xs text-ink/50">US dollar prices are a guide. Nothing is final until we confirm in writing.</p>
+      <PrivacyNote className="mt-1" />
 
       <a
         href={waLink(tourQuestion(tour))}

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { MailIcon, WhatsAppIcon } from "@/components/Icons";
+import PrivacyNote from "@/components/PrivacyNote";
 import { tours } from "@/data/tours";
 import { ENQUIRY_OPENING, enquiryMessage, guestsText, mailLink, waLink } from "@/lib/whatsapp";
 import { formatRand, formatUsd } from "@/lib/price";
@@ -108,6 +109,7 @@ export default function EnquiryForm() {
           <MailIcon className="h-4 w-4" /> Send by email
         </button>
       </div>
+      <PrivacyNote className="mt-3" />
     </div>
   );
 }

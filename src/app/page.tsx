@@ -5,10 +5,11 @@ import ReviewCard from "@/components/ReviewCard";
 import FaqList from "@/components/FaqList";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
-import { ArrowIcon, AwardIcon, CheckIcon, PinIcon, ShieldIcon, UsersIcon, WhatsAppIcon } from "@/components/Icons";
+import { ArrowIcon, AwardIcon, CheckIcon, InstagramIcon, PinIcon, ShieldIcon, UsersIcon, WhatsAppIcon } from "@/components/Icons";
 import { tours } from "@/data/tours";
 import { reviews } from "@/data/reviews";
 import { faqs } from "@/data/faqs";
+import { instagramPosts, instaUrl } from "@/data/instagram";
 import { faqSchema } from "@/lib/schema";
 import { SOCIAL } from "@/lib/site";
 
@@ -214,6 +215,50 @@ export default function Home() {
               Frank&apos;s Airbnb profile
             </a>
           </p>
+        </div>
+      </section>
+
+      {/* 6b. Instagram */}
+      <section className="bg-navy">
+        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="eyebrow on-dark">Follow along</p>
+              <h2 className="mt-3 text-4xl font-semibold text-white">@mgexecutivetravel</h2>
+              <p className="mt-3 text-white/70">Moments from across the Western Cape.</p>
+            </div>
+            <a
+              href={SOCIAL.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 rounded-full bg-gold-btn px-5 py-3 text-sm font-semibold text-navy transition hover:brightness-105"
+            >
+              <InstagramIcon className="h-4 w-4" /> Follow on Instagram
+            </a>
+          </div>
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            {instagramPosts.map((post) => (
+              <a
+                key={post.code}
+                href={instaUrl(post)}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={post.reel ? "Watch this reel on Instagram" : "View this post on Instagram"}
+                className="group relative block aspect-square overflow-hidden rounded-xl"
+              >
+                <Image
+                  src={`/images/instagram/${post.code}.webp`}
+                  alt={post.alt}
+                  fill
+                  sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw"
+                  className="object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span className="absolute inset-0 flex items-center justify-center bg-navy/0 text-white opacity-0 transition group-hover:bg-navy/40 group-hover:opacity-100">
+                  <InstagramIcon className="h-7 w-7" />
+                </span>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 
