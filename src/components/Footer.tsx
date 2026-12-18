@@ -76,8 +76,12 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto max-w-7xl px-5 py-5 text-xs text-white/50 lg:px-8">
-          © {new Date().getFullYear()} MG Executive Travel &amp; Tours. All rights reserved.
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-5 text-xs text-white/50 lg:px-8">
+          <span>© {new Date().getFullYear()} MG Executive Travel &amp; Tours. All rights reserved.</span>
+          <span className="flex gap-5">
+            <Link href="/privacy" className="transition hover:text-white">Privacy policy (POPIA)</Link>
+            <Link href="/terms" className="transition hover:text-white">Terms &amp; cancellation</Link>
+          </span>
         </div>
       </div>
     </footer>
