@@ -8,8 +8,10 @@ import TourCard from "@/components/TourCard";
 import Gallery from "@/components/Gallery";
 import MobileBookingBar from "@/components/MobileBookingBar";
 import JsonLd from "@/components/JsonLd";
+import FaqList from "@/components/FaqList";
+import { tourFaqs } from "@/data/tourFaqs";
 import { CheckIcon, ClockIcon, CrossIcon, LunchIcon, PinIcon, UsersIcon } from "@/components/Icons";
-import { breadcrumbSchema, tourSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema, tourSchema } from "@/lib/schema";
 
 export function generateStaticParams() {
   return tours.map((t) => ({ slug: t.slug }));
@@ -32,6 +34,7 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
   const tour = getTour(slug);
   if (!tour) notFound();
 
+  const questions = tourFaqs(tour);
   const included = [...STANDARD_INCLUDED, ...(tour.included ?? [])];
   const facts = [
     { icon: ClockIcon, label: "Duration", value: tour.duration },
@@ -45,6 +48,7 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
   return (
     <>
       <JsonLd data={tourSchema(tour)} />
+      <JsonLd data={faqSchema(questions)} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -174,6 +178,13 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
               </ul>
             </section>
           )}
+
+          <section>
+            <h2 className="text-2xl font-semibold text-navy">Questions about this tour</h2>
+            <div className="mt-5">
+              <FaqList items={questions} />
+            </div>
+          </section>
         </div>
 
         <aside id="book" className="scroll-mt-24 lg:sticky lg:top-24 lg:self-start">

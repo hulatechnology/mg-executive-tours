@@ -1,16 +1,12 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 
-// Search engines and AI search assistants may read the site. Bots that only collect data to train
-// AI models are blocked. (A choice for the client; change here if they prefer otherwise.)
-const TRAINING_BOTS = ["GPTBot", "CCBot", "Google-Extended", "ClaudeBot", "anthropic-ai", "Bytespider", "meta-externalagent", "Applebot-Extended"];
-
+// Every search engine and AI assistant may read the whole site, so Frank's tours can come up
+// in Google, Bing, ChatGPT, Claude, Perplexity, Siri and Gemini answers. (Changed 18 December 2026:
+// AI data collectors were blocked before; opened up on request.)
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [
-      { userAgent: "*", allow: "/" },
-      { userAgent: TRAINING_BOTS, disallow: "/" },
-    ],
+    rules: [{ userAgent: "*", allow: "/" }],
     sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
