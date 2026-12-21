@@ -26,6 +26,7 @@ export interface Tour {
   categories: Category[];
   fromZAR: number;
   specialZAR?: number; // a special price that replaces fromZAR while it runs
+  singleZAR?: number; // price for someone travelling alone (single supplement), shown under the main price
   priceUnit?: string; // shown after the price, e.g. "per person sharing"
   lunch?: boolean;
   featured?: boolean; // shown on the home page

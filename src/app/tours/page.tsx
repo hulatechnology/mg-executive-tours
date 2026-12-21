@@ -27,7 +27,6 @@ export default function ToursPage() {
       />
       <PageHeader
         crumbs={[{ name: "Home", href: "/" }, { name: "Tours" }]}
-        eyebrow="Our tours"
         title="Private day tours from Cape Town"
         intro="Every tour is private or small-group, with no more than 6 guests per vehicle and pickup from your accommodation. Don't see exactly what you want? We'll build a custom tour."
       />

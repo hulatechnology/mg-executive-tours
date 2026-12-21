@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import HeroCarousel from "@/components/HeroCarousel";
 import TourCard from "@/components/TourCard";
 import ReviewCard from "@/components/ReviewCard";
 import FaqList from "@/components/FaqList";
@@ -21,7 +22,19 @@ const TRUST = [
   { icon: AwardIcon, title: "27 years in Cape Town", text: "Local knowledge you can't read in a guidebook" },
   { icon: ShieldIcon, title: "Registered tour operator", text: "An experienced, registered guide" },
   { icon: UsersIcon, title: "Private & small groups", text: "Never more than 6 guests per vehicle" },
-  { icon: PinIcon, title: "Hotel pickup", text: "From your door in and around Cape Town" },
+  { icon: PinIcon, title: "Pickup as you request", text: "We collect you wherever and whenever suits you" },
+];
+
+const HERO_SLIDES = [
+  {
+    src: "/images/site/table-mountain-sunset-bloubergstrand.webp",
+    alt: "Table Mountain at sunset, seen across the bay from Bloubergstrand",
+    position: "50% 60%",
+  },
+  {
+    src: "/images/site/cape-town-harbour-aerial.webp",
+    alt: "Table Mountain, the city and the V&A Waterfront seen from above the bay",
+  },
 ];
 
 const homeFaqs = faqs.slice(0, 4);
@@ -35,25 +48,16 @@ export default function Home() {
 
       {/* 1. Banner */}
       <section className="relative isolate flex h-[92svh] max-h-[880px] min-h-[600px] items-end overflow-hidden bg-navy">
-        <Image
-          src="/images/site/table-mountain-sunset-bloubergstrand.webp"
-          alt="Table Mountain at sunset, seen across the bay from Bloubergstrand"
-          fill
-          priority
-          sizes="100vw"
-          quality={90}
-          className="-z-10 object-cover object-[50%_60%]"
-        />
+        <HeroCarousel slides={HERO_SLIDES} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy via-navy/45 to-navy/30" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy/70 via-transparent to-transparent" />
 
         <div className="mx-auto w-full max-w-7xl px-5 pb-28 pt-36 lg:px-8 lg:pb-36">
-          <p className="eyebrow on-dark">Private tours · Cape Town &amp; the Western Cape</p>
-          <h1 className="mt-5 max-w-3xl text-[2.6rem] font-semibold leading-[1.05] text-white sm:text-6xl lg:text-7xl">
+          <h1 className="max-w-3xl text-[2.6rem] font-semibold leading-[1.05] text-white sm:text-6xl lg:text-7xl">
             Private Cape Town tours, curated for you
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
-            Table Mountain to the Winelands, safaris to the sea. Small groups of up to six, pickup from your hotel, and a
+            Table Mountain to the Winelands, safaris to the sea. Small groups of up to six, pickup wherever suits you, and a
             guide who has called Cape Town home for 27 years.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -94,7 +98,6 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div>
-            <p className="eyebrow">Our tours</p>
             <h2 className="mt-3 text-4xl font-semibold text-navy sm:text-5xl">Popular tours</h2>
             <p className="mt-4 max-w-xl text-ink/65">
               Every tour is private, with pickup from your accommodation. A light lunch is included on our City and Cape
@@ -131,7 +134,6 @@ export default function Home() {
             </div>
           </div>
           <div className="pt-6 lg:pt-0">
-            <p className="eyebrow">Meet your guide</p>
             <h2 className="mt-3 text-4xl font-semibold text-navy sm:text-5xl">Hi, I&apos;m Frank</h2>
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink/75">
               <p>
@@ -174,7 +176,6 @@ export default function Home() {
             />
           </div>
           <div className="p-8 sm:p-12 lg:col-span-3">
-            <p className="eyebrow on-dark">Custom tours</p>
             <h2 className="mt-3 text-3xl font-semibold text-white sm:text-4xl">Your trip, planned around you</h2>
             <p className="mt-4 max-w-xl leading-relaxed text-white/75">
               One day or a whole week, two people or a team of twelve. Tell Frank what you love and he&apos;ll put
@@ -201,7 +202,6 @@ export default function Home() {
       <section className="bg-cream">
         <div className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
           <div className="text-center">
-            <p className="eyebrow">Guest reviews</p>
             <h2 className="mt-3 text-4xl font-semibold text-navy sm:text-5xl">What our guests say</h2>
           </div>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
@@ -227,7 +227,6 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <p className="eyebrow on-dark">Follow along</p>
               <h2 className="mt-3 text-4xl font-semibold text-white">@mgexecutivetravel</h2>
               <p className="mt-3 text-white/70">Moments from across the Western Cape.</p>
             </div>
@@ -269,7 +268,6 @@ export default function Home() {
       {/* 7. FAQ */}
       <section className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-3 lg:px-8">
         <div>
-          <p className="eyebrow">Good to know</p>
           <h2 className="mt-3 text-4xl font-semibold text-navy">Questions before you book</h2>
           <p className="mt-4 text-ink/65">Pickups, prices, group sizes and more.</p>
           <Link href="/faq" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-gold-text">

@@ -22,7 +22,7 @@ export default function LegalPage({
 }) {
   return (
     <>
-      <PageHeader crumbs={[{ name: "Home", href: "/" }, { name: crumb }]} eyebrow="Legal" title={title} />
+      <PageHeader crumbs={[{ name: "Home", href: "/" }, { name: crumb }]} title={title} />
       <section className="mx-auto max-w-3xl px-5 py-16 leading-relaxed text-ink/80 lg:px-8">
         <p className="text-sm text-ink/55">Effective date: {effective}</p>
         <p className="mt-6">{intro}</p>

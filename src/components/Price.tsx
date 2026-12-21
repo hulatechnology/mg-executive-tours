@@ -16,6 +16,11 @@ export default function Price({ tour, size = "md" }: { tour: Tour; size?: "md" |
       {tour.specialZAR && <span className="ml-2 text-sm text-ink/45 line-through">{formatRand(tour.fromZAR)}</span>}
       {tour.priceUnit && <span className="mt-0.5 block text-xs font-medium text-ink/70">{tour.priceUnit}</span>}
       <span className="mt-0.5 block text-xs font-medium text-ink/55">≈ {formatUsd(zar)}</span>
+      {tour.singleZAR && (
+        <span className="mt-1.5 block text-xs font-medium text-ink/70">
+          Travelling alone: {formatRand(tour.singleZAR)} ≈ {formatUsd(tour.singleZAR)}
+        </span>
+      )}
     </div>
   );
 }

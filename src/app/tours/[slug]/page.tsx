@@ -68,8 +68,7 @@ export default async function TourPage({ params }: PageProps<"/tours/[slug]">) {
               <span className="mx-2">/</span>
               <span className="text-ink/80">{tour.name}</span>
             </nav>
-            <p className="eyebrow mt-8">{tour.categories.filter((c) => !["Full day", "Half day", "Overnight"].includes(c)).join(" · ") || "Tour"}</p>
-            <h1 className="mt-3 text-4xl font-semibold leading-tight text-navy sm:text-5xl">{tour.name}</h1>
+            <h1 className="mt-8 text-4xl font-semibold leading-tight text-navy sm:text-5xl">{tour.name}</h1>
             <p className="mt-4 font-display text-xl italic text-ink/70">{tour.tagline}</p>
             <dl className="mt-8 grid grid-cols-2 gap-x-6 gap-y-5">
               {facts.map(({ icon: Icon, label, value }) => (

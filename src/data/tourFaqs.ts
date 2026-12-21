@@ -62,11 +62,12 @@ const SPECIFIC: Record<string, Faq[]> = {
 export function tourFaqs(t: Tour): Faq[] {
   const price = t.specialZAR ?? t.fromZAR;
   const unit = t.priceUnit ? ` ${t.priceUnit}` : "";
+  const single = t.singleZAR ? ` Travelling alone, the price is ${formatRand(t.singleZAR)} (about ${formatUsd(t.singleZAR)}).` : "";
   const special = t.specialZAR ? ` on special (usually from ${formatRand(t.fromZAR)})` : "";
   return [
     {
       q: `How much does the ${t.name} cost?`,
-      a: `From ${formatRand(price)}${unit}${special}, about ${formatUsd(price)}. Your exact price depends on your group size and is confirmed in writing before you book. Entrance fees and optional activities are extra.`,
+      a: `From ${formatRand(price)}${unit}${special}, about ${formatUsd(price)}.${single} Your exact price depends on your group size and is confirmed in writing before you book. Entrance fees and optional activities are extra.`,
     },
     {
       q: "Do you pick up from my hotel?",

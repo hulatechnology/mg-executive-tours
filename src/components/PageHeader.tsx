@@ -1,12 +1,10 @@
 import Link from "next/link";
 
 export default function PageHeader({
-  eyebrow,
   title,
   intro,
   crumbs,
 }: {
-  eyebrow: string;
   title: string;
   intro?: string;
   crumbs: { name: string; href?: string }[];
@@ -22,8 +20,8 @@ export default function PageHeader({
             </span>
           ))}
         </nav>
-        <p className="eyebrow mt-8">{eyebrow}</p>
-        <h1 className="mt-3 max-w-3xl text-4xl font-semibold text-navy sm:text-5xl">{title}</h1>
+
+        <h1 className="mt-8 max-w-3xl text-4xl font-semibold text-navy sm:text-5xl">{title}</h1>
         {intro && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink/70">{intro}</p>}
       </div>
     </section>

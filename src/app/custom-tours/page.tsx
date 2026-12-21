@@ -26,7 +26,6 @@ export default function CustomToursPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Custom tours", path: "/custom-tours" }])} />
       <PageHeader
         crumbs={[{ name: "Home", href: "/" }, { name: "Custom tours" }]}
-        eyebrow="Custom tours"
         title="A Cape Town trip planned around you"
         intro="Our set tours are a starting point. Mix and match them, add a night away, or plan a whole week for your family or team. For groups bigger than six, we arrange extra vehicles."
       />

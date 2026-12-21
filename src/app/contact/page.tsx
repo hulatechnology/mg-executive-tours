@@ -19,7 +19,6 @@ export default function ContactPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])} />
       <PageHeader
         crumbs={[{ name: "Home", href: "/" }, { name: "Contact" }]}
-        eyebrow="Contact"
         title="Let's plan your trip"
         intro={`Talk to ${OWNER} directly. Fill in the form and your enquiry arrives on his WhatsApp with all the details.`}
       />

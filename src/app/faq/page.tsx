@@ -18,7 +18,7 @@ export default function FaqPage() {
     <>
       <JsonLd data={faqSchema(faqs)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "FAQ", path: "/faq" }])} />
-      <PageHeader crumbs={[{ name: "Home", href: "/" }, { name: "FAQ" }]} eyebrow="Good to know" title="Frequently asked questions" />
+      <PageHeader crumbs={[{ name: "Home", href: "/" }, { name: "FAQ" }]} title="Frequently asked questions" />
       <section className="mx-auto max-w-4xl px-5 py-16 lg:px-8">
         <FaqList items={faqs} />
       </section>

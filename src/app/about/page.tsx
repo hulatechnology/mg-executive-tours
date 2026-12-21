@@ -19,7 +19,6 @@ export default function AboutPage() {
       <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }, { name: "About Frank", path: "/about" }])} />
       <PageHeader
         crumbs={[{ name: "Home", href: "/" }, { name: "About Frank" }]}
-        eyebrow="About us"
         title="27 years of sharing Cape Town"
       />
       <section className="mx-auto grid max-w-7xl items-start gap-14 px-5 py-16 lg:grid-cols-2 lg:px-8">
@@ -45,9 +44,8 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-cream">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8">
-          <div className="order-2 lg:order-1">
-            <p className="eyebrow">Getting around</p>
+        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+          <div className="max-w-3xl">
             <h2 className="mt-3 text-3xl font-semibold text-navy sm:text-4xl">Comfortable, private transport</h2>
             <p className="mt-5 text-lg leading-relaxed text-ink/75">
               All our vehicles are air-conditioned, and we use German-built vehicles on our private tours, with options
@@ -64,9 +62,6 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-          </div>
-          <div className="relative order-1 aspect-[16/10] overflow-hidden rounded-2xl lg:order-2">
-            <Image src="/images/site/german-vehicle.webp" alt="A black German-built SUV used for private tours" fill sizes="(min-width: 1024px) 600px, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
