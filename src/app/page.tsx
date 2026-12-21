@@ -34,7 +34,7 @@ const HERO_SLIDES = [
   {
     src: "/images/site/robben-island-aerial.webp",
     alt: "Robben Island from the air, with Table Mountain across the bay",
-    position: "50% 45%",
+    position: "50% 40%",
   },
 ];
 

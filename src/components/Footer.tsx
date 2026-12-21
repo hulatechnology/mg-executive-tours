@@ -97,6 +97,13 @@ export default function Footer() {
             <Link href="/privacy" className="transition hover:text-navy">Privacy policy (POPIA)</Link>
             <Link href="/terms" className="transition hover:text-navy">Terms &amp; cancellation</Link>
           </span>
+          {/* Required by the photo licence (CC BY 2.0) for the Robben Island slide on the home page */}
+          <span className="w-full text-[11px] text-ink/45">
+            Robben Island photo:{" "}
+            <a href="https://commons.wikimedia.org/wiki/File:Robben_Island_-_Cape_Town,_South_Africa_(3883849594).jpg" target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:text-navy hover:underline">South African Tourism</a>
+            ,{" "}
+            <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:text-navy hover:underline">CC BY 2.0</a>
+          </span>
         </div>
       </div>
     </footer>
