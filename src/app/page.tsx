@@ -32,8 +32,9 @@ const HERO_SLIDES = [
     position: "50% 60%",
   },
   {
-    src: "/images/site/cape-town-harbour-aerial.webp",
-    alt: "Table Mountain, the city and the V&A Waterfront seen from above the bay",
+    src: "/images/site/cape-town-aerial-robben-island.webp",
+    alt: "Lion's Head, the city and Robben Island in Table Bay, seen from Table Mountain",
+    position: "50% 40%",
   },
 ];
 
