@@ -32,9 +32,9 @@ const HERO_SLIDES = [
     position: "50% 60%",
   },
   {
-    src: "/images/site/cape-town-aerial-robben-island.webp",
-    alt: "Lion's Head, the city and Robben Island in Table Bay, seen from Table Mountain",
-    position: "50% 40%",
+    src: "/images/site/robben-island-aerial.webp",
+    alt: "Robben Island from the air, with Table Mountain across the bay",
+    position: "50% 45%",
   },
 ];
 
