@@ -25,7 +25,7 @@ export default function MobileBookingBar({ tour }: { tour: Tour }) {
         }`}
       >
         <div className="mx-auto flex max-w-xl items-center justify-between gap-3">
-          <Price tour={tour} />
+          <Price tour={tour} single={false} />
           <a href="#book" className="rounded-full bg-gold-btn px-7 py-3 text-sm font-bold text-navy transition hover:bg-gold-btn-hover">
             Book now
           </a>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import Price from "@/components/Price";
+import Price, { SingleSupplement } from "@/components/Price";
 import { ArrowIcon, ClockIcon, LunchIcon } from "@/components/Icons";
 import type { Tour } from "@/data/types";
 
@@ -39,11 +39,12 @@ export default function TourCard({ tour, priority = false }: { tour: Tour; prior
         <h3 className="text-xl font-semibold text-navy">{tour.name}</h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-ink/70">{tour.summary}</p>
         <div className="mt-5 flex items-end justify-between border-t border-black/5 pt-4">
-          <Price tour={tour} />
+          <Price tour={tour} single={false} />
           <span className="flex items-center gap-1.5 text-sm font-semibold text-gold-text transition group-hover:gap-2.5">
             View tour <ArrowIcon />
           </span>
         </div>
+        <SingleSupplement tour={tour} className="mt-3" />
       </div>
     </Link>
   );

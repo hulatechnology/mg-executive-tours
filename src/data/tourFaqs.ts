@@ -62,7 +62,7 @@ const SPECIFIC: Record<string, Faq[]> = {
 export function tourFaqs(t: Tour): Faq[] {
   const price = t.specialZAR ?? t.fromZAR;
   const unit = t.priceUnit ? ` ${t.priceUnit}` : "";
-  const single = t.singleZAR ? ` Travelling alone, the price is ${formatRand(t.singleZAR)} (about ${formatUsd(t.singleZAR)}).` : "";
+  const single = t.singleZAR ? ` A single supplement applies if you travel alone: the price is then ${formatRand(t.singleZAR)} per person (about ${formatUsd(t.singleZAR)}).` : "";
   const special = t.specialZAR ? ` on special (usually from ${formatRand(t.fromZAR)})` : "";
   return [
     {

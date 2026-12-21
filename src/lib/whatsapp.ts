@@ -16,7 +16,7 @@ export function mailLink(subject: string, body: string): string {
 // The price as the guest saw it on the site, so Frank knows what they're expecting.
 export function priceText(t: Tour): string {
   const unit = t.priceUnit ? ` ${t.priceUnit}` : "";
-  const single = t.singleZAR ? `. Travelling alone: ${formatRand(t.singleZAR)} / about ${formatUsd(t.singleZAR)}` : "";
+  const single = t.singleZAR ? `. Single supplement (travelling alone): ${formatRand(t.singleZAR)} per person / about ${formatUsd(t.singleZAR)}` : "";
   return (t.specialZAR
     ? `Special ${formatRand(t.specialZAR)} / about ${formatUsd(t.specialZAR)} (usually ${formatRand(t.fromZAR)})${unit}`
     : `From ${formatRand(t.fromZAR)} / about ${formatUsd(t.fromZAR)}${unit}`) + single;

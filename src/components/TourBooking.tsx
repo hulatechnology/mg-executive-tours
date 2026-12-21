@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Price from "@/components/Price";
+import Price, { SingleSupplement } from "@/components/Price";
 import { MailIcon, WhatsAppIcon } from "@/components/Icons";
 import PrivacyNote from "@/components/PrivacyNote";
 import { BOOKING_OPENING, enquiryMessage, mailLink, tourQuestion, waLink } from "@/lib/whatsapp";
@@ -40,13 +40,16 @@ export default function TourBooking({ tour }: { tour: Tour }) {
 
   return (
     <div className="rounded-2xl bg-white p-6 shadow-[0_20px_50px_-24px_rgba(14,34,64,0.35)] ring-1 ring-black/5">
-      <div className="flex items-end justify-between gap-4 border-b border-black/5 pb-5">
-        <Price tour={tour} size="lg" />
-        <span className="text-right text-xs text-ink/55">
-          Up to 6 guests
-          <br />
-          per vehicle
-        </span>
+      <div className="border-b border-black/5 pb-5">
+        <div className="flex items-end justify-between gap-4">
+          <Price tour={tour} size="lg" single={false} />
+          <span className="text-right text-xs text-ink/55">
+            Up to 6 guests
+            <br />
+            per vehicle
+          </span>
+        </div>
+        <SingleSupplement tour={tour} className="mt-3" />
       </div>
       <h2 className="mt-5 text-xl font-semibold text-navy">Book this tour</h2>
       <p className="mt-1 text-sm text-ink/60">Send us your details and we&apos;ll confirm your date and price in writing.</p>
